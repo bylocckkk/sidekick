@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sidekick — Sneakers that think on their feet</title>
+<meta name="description" content="Sidekick is your AI sneaker stylist and curated sneaker marketplace. Tell it your vibe, budget and plans — it finds the pair that feels made for you.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0b0b'/%3E%3Ctext x='32' y='46' font-size='42' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23ffffff'%3E%E2%9C%B3%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#shop">Skip to shop</a>
+
+<!-- HEADER -->
+<header class="site-header" id="siteHeader">
+  <div class="container-wide topbar">
+    <a href="#top" class="brand" aria-label="Sidekick home">Sidekick<span class="brand-star" aria-hidden="true">✳</span></a>
+    <form class="top-search" id="heroAsk" role="search" autocomplete="off">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      <input id="heroInput" type="text" placeholder="Search for anything — ask Sidekick for your next pair" aria-label="Ask Sidekick what shoes you want">
+      <button type="submit">Search</button>
+    </form>
+    <div class="top-actions">
+      <button class="bag-btn" id="bagBtn" type="button" aria-label="Open shopping bag">Bag <span class="bag-count" id="bagCount">0</span></button>
+      <button class="top-link" type="button" data-open-quiz>Find my solemate</button>
+      <button class="top-cta" type="button" data-open-ai>Ask Sidekick</button>
+    </div>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="nav-links" id="navLinks" aria-label="Primary">
+    <button class="nav-close" id="navClose" type="button" aria-label="Close menu">✕</button>
+    <a href="#shop" data-nav="shop">Shop</a>
+    <a href="#shop" data-filter-link="lifestyle">Lifestyle</a>
+    <a href="#shop" data-filter-link="running">Running</a>
+    <a href="#shop" data-filter-link="limited">Limited</a>
+    <a href="#ai" data-nav="ai">Sidekick AI</a>
+    <a href="#solemate" data-nav="solemate">Solemate Finder</a>
+    <a href="#fitlab" data-nav="fitlab">Fit Lab</a>
+    <a href="#reviews" data-nav="reviews">Reviews</a>
+    <div class="nav-mobile-cta">
+      <button class="btn btn-dark btn-lg" type="button" data-open-ai><span class="spark">✦</span> Ask Sidekick</button>
+      <button class="btn btn-outline btn-lg" type="button" data-open-quiz>Find my solemate</button>
+    </div>
+  </nav>
+  <div class="announce" aria-hidden="true">
+    <div class="announce-track">
+      <span><b>Learn more</b> Free shipping on orders over $120</span><i>✳</i><span><b>Learn more</b> 30-day at-home fit guarantee</span><i>✳</i><span><b>Learn more</b> Sidekick AI stylist is online 24/7</span><i>✳</i><span><b>Learn more</b> New drops every Friday — limited runs, no restocks</span><i>✳</i>
+      <span><b>Learn more</b> Free shipping on orders over $120</span><i>✳</i><span><b>Learn more</b> 30-day at-home fit guarantee</span><i>✳</i><span><b>Learn more</b> Sidekick AI stylist is online 24/7</span><i>✳</i><span><b>Learn more</b> New drops every Friday — limited runs, no restocks</span><i>✳</i>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-slide" id="heroSlide">
+    <img class="hero-img" id="heroImg" src="assets/campaign-kickback.jpg" alt="Legs in brown trousers with white high-top sneakers kicked up against a yellow wall" width="1600" height="1082">
+    <div class="hero-shade" aria-hidden="true"></div>
+    <button class="hero-arrow prev" id="heroPrev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="hero-arrow next" id="heroNext" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    <div class="hero-content" id="heroContent">
+      <span class="hero-eyebrow" id="heroEyebrow">Style-scanned · Solemate approved</span>
+      <h1 id="heroTitle">Sneakers that think on their feet.</h1>
+      <p class="hero-sub" id="heroSub">Meet Sidekick — the AI stylist that knows your vibe, your size and your sole.</p>
+      <div class="hero-ctas">
+        <a class="btn-hero" href="#shop">Shop now</a>
+        <button class="hero-cta-ghost" type="button" data-open-ai>✦ Ask Sidekick</button>
+      </div>
+    </div>
+    <div class="hero-dots" id="heroDots" aria-label="Hero slides"></div>
+  </div>
+  <div class="container-wide hero-trending">
+    <span class="ht-label">Trending searches</span>
+    <div class="ask-chips">
+      <button type="button" data-prompt="Clean white sneakers for everyday, under $160">clean white kicks</button>
+      <button type="button" data-prompt="Best running shoes for long road runs">running on clouds</button>
+      <button type="button" data-prompt="Going-out sneakers that are still comfy">date-night blacks</button>
+      <button type="button" data-prompt="Show me something loud and limited under $180">loud &amp; limited</button>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div class="trust-strip" id="trustStrip">
+  <div class="container-wide trust-inner">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3Z"/><path d="m9 12 2.2 2.2L15.4 10"/></svg>
+    <span><strong>AI fit-checked &amp; solemate approved</strong><span class="trust-more"> — every pair is style-scanned and size-verified before it hits your bag.</span></span>
+    <button class="trust-link" type="button" data-open-ai>Ask Sidekick</button>
+  </div>
+  <button class="strip-close" id="stripClose" type="button" aria-label="Dismiss announcement"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+</div>
+
+<!-- SHOP -->
+<section class="shop" id="shop">
+  <div class="container-wide">
+    <div class="row-head reveal">
+      <h2 class="row-title">Trending Footwear</h2>
+      <div class="filters" id="filters" role="group" aria-label="Filter products">
+        <button class="filter-btn active" type="button" data-filter="all">All <span>06</span></button>
+        <button class="filter-btn" type="button" data-filter="lifestyle">Lifestyle <span>02</span></button>
+        <button class="filter-btn" type="button" data-filter="running">Running <span>02</span></button>
+        <button class="filter-btn" type="button" data-filter="limited">Limited <span>02</span></button>
+      </div>
+      <span class="result-count" id="resultCount">Showing 6 pairs</span>
+    </div>
+    <div class="product-grid" id="productGrid"></div>
+  </div>
+</section>
+
+<!-- SIDEKICK AI -->
+<section class="ai-section" id="ai">
+  <div class="container-wide ai-band">
+    <div class="feature reveal">
+      <img class="feature-img" src="assets/hero-street.jpg" alt="Black sneaker on a ledge in front of colorful street art" loading="lazy" width="1600" height="1067">
+      <div class="feature-shade" aria-hidden="true"></div>
+      <div class="feature-card">
+        <span class="feature-eyebrow">Sidekick AI · Online 24/7</span>
+        <h2 class="feature-title">Your personal sneaker stylist.</h2>
+        <p class="feature-text">Tell Sidekick your vibe, budget and plans. It scans every silhouette, checks your fit and serves the pair that feels made for you.</p>
+        <div class="feature-stats">
+          <div><strong>12k+</strong><span>sneakerheads styled</span></div>
+          <div><strong>4.9★</strong><span>average match rating</span></div>
+          <div><strong>24/7</strong><span>always online</span></div>
+        </div>
+        <button class="btn btn-dark" type="button" data-open-ai>✦ Ask Sidekick</button>
+      </div>
+    </div>
+    <div class="ai-side reveal">
+      <div class="edit-head"><h3 class="row-title">Fresh Drops</h3><span class="edit-view">Picked by Sidekick</span></div>
+      <div class="edit-grid" id="aiPicks"></div>
+    </div>
+  </div>
+</section>
+
+<!-- EDIT ROW -->
+<section class="edit-section">
+  <div class="container-wide edit-row" id="editRow"></div>
+</section>
+
+<!-- SOLEMATE QUIZ -->
+<section class="quiz-section" id="solemate">
+  <div class="container-wide quiz-band">
+    <div class="feature quiz-feature reveal">
+      <img class="feature-img" src="assets/products/redalert.jpg" alt="Red knit running sneakers leaning against a sunlit wall" loading="lazy" width="1000" height="1250">
+      <div class="feature-shade" aria-hidden="true"></div>
+      <div class="feature-card">
+        <span class="feature-eyebrow">Solemate Finder</span>
+        <h2 class="feature-title">Three questions. One solemate.</h2>
+        <p class="feature-text">Not ready to chat? Same brain, speed-run edition. Tap your way to the pair that gets you — no logins, no long forms.</p>
+        <div class="feature-pills"><span>15 seconds</span><span>Real match score</span><span>Zero logins</span></div>
+      </div>
+    </div>
+    <div class="quiz-card reveal" id="quizCard">
+      <div class="quiz-top">
+        <span id="quizStepLabel">Question 1 of 3</span>
+        <div class="quiz-progress"><i id="quizProgressBar"></i></div>
+      </div>
+      <div id="quizBody"></div>
+    </div>
+  </div>
+</section>
+
+<!-- FIT LAB -->
+<section class="fitlab" id="fitlab">
+  <div class="container-wide">
+    <div class="sec-head reveal">
+      <div><span class="kicker">05 — Fit Lab</span><h2>The right size, guaranteed.</h2></div>
+      <p class="sec-side">Most returns happen because of fit. Sidekick's Fit Lab reads your foot profile and locks in your size before you hit add to bag.</p>
+    </div>
+    <div class="fitlab-grid">
+      <div class="fit-controls reveal">
+        <div class="fit-field">
+          <div class="fit-label"><label for="usualSize">Your usual sneaker size</label><output id="sizeOut" for="usualSize">US 9.5</output></div>
+          <input type="range" id="usualSize" min="5" max="13" step="0.5" value="9.5">
+          <div class="range-ends"><span>US 5</span><span>US 13</span></div>
+        </div>
+        <div class="fit-field">
+          <span class="fit-label" id="widthLabel">Foot width</span>
+          <div class="segmented" id="widthSeg" role="group" aria-labelledby="widthLabel">
+            <button type="button" data-value="narrow">Narrow</button>
+            <button type="button" data-value="regular" class="active">Regular</button>
+            <button type="button" data-value="wide">Wide</button>
+          </div>
+        </div>
+        <div class="fit-field">
+          <span class="fit-label" id="archLabel">Arch</span>
+          <div class="segmented" id="archSeg" role="group" aria-labelledby="archLabel">
+            <button type="button" data-value="low">Low</button>
+            <button type="button" data-value="mid" class="active">Mid</button>
+            <button type="button" data-value="high">High</button>
+          </div>
+        </div>
+        <p class="fit-footnote">✦ We save this profile for size recs across the site. Nothing leaves your browser.</p>
+      </div>
+      <div class="fit-result reveal">
+        <div class="fit-result-top"><span class="kicker">Your fit profile</span><span class="live-pill"><i class="live-dot"></i> live readout</span></div>
+        <div class="fit-size-row">
+          <div><span class="fit-cap">Sidekick recommends</span><strong id="fitSize">US 9.5</strong></div>
+          <div class="fit-score"><span class="match-ring" id="fitConfidence">97%</span><small>fit confidence</small></div>
+        </div>
+        <p id="fitTip">Regular width + mid arch: true to size. Cloudhopper 01 will hug the midfoot without pinching.</p>
+        <div class="fit-picks" id="fitPicks"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="container-wide">
+    <div class="sec-head reveal">
+      <div><span class="kicker">06 — The hype</span><h2>Word on the street.</h2></div>
+      <div class="review-summary"><strong>4.9</strong><div><div class="stars" aria-label="4.9 out of 5 stars">★★★★★</div><span>from 2,400+ verified reviews</span></div></div>
+    </div>
+    <div class="review-grid">
+      <article class="review-card reveal">
+        <div class="review-stars" aria-hidden="true">★★★★★</div>
+        <p class="review-quote">"I typed <strong>'first-date shoes that aren't boring'</strong> and Sidekick sent me Cloudhopper 01. Three compliments before the appetisers arrived."</p>
+        <button class="review-product" type="button" data-open-product="cloudhopper"><img src="assets/products/cloudhopper.jpg" alt="" loading="lazy">Cloudhopper 01 · $145</button>
+        <div class="review-person"><span class="review-av rv1">JM</span><div><strong>Jordan M.</strong><span>@jordansneaks · LA</span></div><span class="verified">✓ Verified</span></div>
+      </article>
+      <article class="review-card reveal">
+        <div class="review-stars" aria-hidden="true">★★★★★</div>
+        <p class="review-quote">"I have wide feet and a high arch, so sneaker shopping is usually a nightmare. The Fit Lab nailed my size on the <strong>very first try.</strong>"</p>
+        <button class="review-product" type="button" data-open-product="static"><img src="assets/products/static.jpg" alt="" loading="lazy">Static · $158</button>
+        <div class="review-person"><span class="review-av rv2">AK</span><div><strong>Aisha K.</strong><span>@aisharuns · Chicago</span></div><span class="verified">✓ Verified</span></div>
+      </article>
+      <article class="review-card reveal">
+        <div class="review-stars" aria-hidden="true">★★★★★</div>
+        <p class="review-quote">"The Solemate quiz is dangerously good. I said 'loud and chunky' and it gave me the Pacemakers. <strong>Obsessed</strong> is an understatement."</p>
+        <button class="review-product" type="button" data-open-product="pacemaker"><img src="assets/products/pacemaker.jpg" alt="" loading="lazy">Pacemaker · $138</button>
+        <div class="review-person"><span class="review-av rv3">RL</span><div><strong>Rio L.</strong><span>@rio.wears · NYC</span></div><span class="verified">✓ Verified</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <div class="container-wide">
+    <div class="newsletter-inner reveal">
+      <div>
+        <span class="kicker">The group chat</span>
+        <h2>First dibs on drops, zero spam.</h2>
+        <p>Join 30k sneakerheads getting weekly picks, early access and the occasional meme. Unsubscribe whenever.</p>
+      </div>
+      <form class="newsletter-form" id="newsletterForm" novalidate>
+        <label class="sr-only" for="emailInput">Email address</label>
+        <input id="emailInput" type="email" placeholder="your@email.com" required>
+        <button class="btn btn-light" type="submit">Sign up <span>↗</span></button>
+        <small id="newsletterNote">By joining you agree to our very chill privacy policy.</small>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-shop">
+    <div class="container-wide">
+      <div class="footer-shop-row">
+        <h3>Shop Footwear</h3>
+        <div class="footer-shop-grid">
+          <a href="#shop" data-filter-link="lifestyle">Lifestyle</a>
+          <a href="#shop" data-filter-link="running">Running</a>
+          <a href="#shop" data-filter-link="limited">Limited</a>
+          <a href="#shop" data-filter-link="all">All Pairs</a>
+          <a href="#solemate">Solemate Finder</a>
+          <a href="#fitlab">Fit Lab</a>
+        </div>
+      </div>
+      <div class="footer-shop-row">
+        <h3>Explore Sidekick</h3>
+        <div class="footer-shop-grid">
+          <a href="#ai">Sidekick AI</a>
+          <a href="#top" data-toast="New drops land every Friday — join the group chat below for first dibs ✦">New Drops</a>
+          <a href="#top" data-toast="Every pair under $150: Cloudhopper 01 ($145), Pacemaker ($138) and Peach Fuzz ($148) ✦">Under $150</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#top" data-toast="White sneakers that go with everything: Cloudhopper 01, Peach Fuzz and Static ✦">Clean &amp; Classic</a>
+          <a href="#top" data-toast="Loud and limited: Red Alert ($172) and Pacemaker ($138) are the statement picks ✦">Statement Picks</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-main">
+    <div class="container-wide footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand" aria-label="Sidekick home">Sidekick<span class="brand-star" aria-hidden="true">✳</span></a>
+        <p>Sneakers that think on their feet. Built with love, fits and a little machine learning.</p>
+        <div class="footer-social">
+          <a href="#top" aria-label="Instagram" data-toast="Instagram is a demo link for now — imagine the fit pics.">IG</a>
+          <a href="#top" aria-label="TikTok" data-toast="TikTok is a demo link for now — imagine the unboxings.">TT</a>
+          <a href="#top" aria-label="X" data-toast="X is a demo link for now — imagine the hot takes.">X</a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Shop</h4><a href="#shop" data-filter-link="all">All pairs</a><a href="#shop" data-filter-link="lifestyle">Lifestyle</a><a href="#shop" data-filter-link="running">Running</a><a href="#shop" data-filter-link="limited">Limited</a></div>
+      <div class="footer-col"><h4>Sidekick</h4><a href="#ai">Sidekick AI</a><a href="#solemate">Solemate finder</a><a href="#fitlab">Fit lab</a><a href="#reviews">Reviews</a></div>
+      <div class="footer-col"><h4>Help</h4><a href="#fitlab">Fit guide</a><a href="#top" data-toast="Free shipping over $120. 30-day returns, no awkward questions.">Shipping &amp; returns</a><a href="#top" data-toast="We're real people! Email hello@sidekick.example and we'll reply within a day.">Contact</a><a href="#top" data-toast="Sidekick is a concept demo. No real orders or payments are processed.">FAQs</a></div>
+    </div>
+    <div class="container-wide footer-legal">
+      <a href="#top" data-toast="Sidekick is a concept demo — an AI sneaker stylist and storefront built to show what shopping could feel like.">About</a>
+      <a href="#top" data-toast="We keep everything in your browser. No accounts, no tracking, no spam.">Privacy</a>
+      <a href="#top" data-toast="Every pair is fit-checked by Sidekick AI and backed by a 30-day fit guarantee.">Trust &amp; safety</a>
+      <a href="#top" data-toast="Free shipping on orders over $120 and 30-day returns, no awkward questions.">Shipping &amp; returns</a>
+      <a href="#top" data-toast="We're real people! Email hello@sidekick.example and we'll reply within a day.">Contact</a>
+      <a href="#top" data-toast="Sidekick is a concept demo. No real orders or payments are processed.">FAQs</a>
+      <span class="footer-legal-brand">Sidekick<span aria-hidden="true">✳</span></span>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container-wide footer-bottom-in">
+      <span>© 2026 Sidekick. Concept demo — not affiliated with brands pictured.</span>
+      <span>Photography via Pexels &amp; Unsplash · Made for sneakerheads</span>
+    </div>
+  </div>
+</footer>
+
+<!-- OVERLAYS -->
+<div class="scrim" id="scrim"></div>
+
+<!-- AI DRAWER -->
+<aside class="drawer ai-drawer" id="aiDrawer" aria-hidden="true" aria-label="Sidekick AI chat">
+  <div class="drawer-head">
+    <div class="ai-head-id">
+      <span class="ai-avatar big" aria-hidden="true">✳</span>
+      <div><strong>Sidekick AI</strong><span><i class="live-dot"></i> online · replies instantly</span></div>
+    </div>
+    <button class="icon-btn" type="button" data-close-drawer aria-label="Close chat">✕</button>
+  </div>
+  <div class="chat-scroll" id="chatScroll"><div class="chat-messages" id="chatMessages"></div></div>
+  <div class="chat-suggestions" id="chatSuggestions"></div>
+  <form class="chat-form" id="chatForm" autocomplete="off">
+    <input id="chatInput" type="text" placeholder="Ask Sidekick anything…" aria-label="Message Sidekick AI">
+    <button type="submit" aria-label="Send message">↑</button>
+  </form>
+  <p class="chat-disclaimer">Sidekick AI is a demo stylist — recommendations are simulated locally on this page.</p>
+</aside>
+
+<!-- BAG DRAWER -->
+<aside class="drawer bag-drawer" id="bagDrawer" aria-hidden="true" aria-label="Shopping bag">
+  <div class="drawer-head">
+    <div><strong class="drawer-title">Your bag</strong><span class="drawer-sub" id="bagSubtitle">0 items</span></div>
+    <button class="icon-btn" type="button" data-close-drawer aria-label="Close bag">✕</button>
+  </div>
+  <div class="bag-body" id="bagBody"></div>
+  <div class="bag-foot" id="bagFoot" hidden>
+    <div class="bag-row"><span>Subtotal</span><strong id="bagSubtotal">$0</strong></div>
+    <div class="bag-row muted"><span>Shipping</span><span id="bagShipping">—</span></div>
+    <button class="btn btn-dark btn-lg btn-full" id="checkoutBtn" type="button">Checkout <span>↗</span></button>
+    <p class="bag-note">Free shipping on orders over $120 · 30-day fit guarantee</p>
+  </div>
+</aside>
+
+<!-- QUICK VIEW MODAL -->
+<div class="modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="pmTitle" aria-hidden="true">
+  <button class="icon-btn modal-close" type="button" data-close-modal aria-label="Close product details">✕</button>
+  <div class="modal-grid">
+    <div class="modal-media"><img id="pmImage" src="" alt=""></div>
+    <div class="modal-info">
+      <span class="kicker" id="pmCat">LIFESTYLE</span>
+      <h2 id="pmTitle"></h2>
+      <div class="modal-price-row"><strong id="pmPrice"></strong><span class="stars" id="pmRating"></span></div>
+      <p id="pmDesc"></p>
+      <div class="pm-fit" id="pmFit"></div>
+      <div class="pm-sizes-head"><span>Select size</span><button type="button" id="pmSizeHelp">Not sure? Use Fit Lab</button></div>
+      <div class="size-grid" id="pmSizes"></div>
+      <div class="modal-actions">
+        <button class="btn btn-dark btn-lg" id="pmAdd" type="button">Add to bag <span>+</span></button>
+        <button class="btn btn-outline btn-lg" id="pmAsk" type="button"><span class="spark">✦</span> Ask Sidekick</button>
+      </div>
+      <ul class="pm-perks"><li>Free shipping over $120</li><li>30-day fit guarantee</li><li>AI fit-matched to your profile</li></ul>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="ai.js"></script>
+</body>
+</html>
